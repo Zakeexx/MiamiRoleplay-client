@@ -1,0 +1,20 @@
+{
+  "launcherVersion": "2.0.0",
+  "downloadUrl": "https://github.com/Zakeexx/MiamiRoleplay-client/releases/latest/download/MiamiRoleplay-Launcher-Setup.exe",
+
+  "clientVersion": "3",
+  "clientZipUrl": "https://github.com/Zakeexx/MiamiRoleplay-client/releases/download/client-v3/MiamiRoleplay-client.zip",
+  "clientZipSha256": "06a6fe5cd85ac39f821701979afab35fe46cf39c673821fa8fd6cd3f8a2de3f5",
+
+  "title": "MiamiRoleplay",
+  "body": "Dobrodošao na MiamiRoleplay!\nZapočni svoj drugi život - ovde je sve moguće.",
+
+  "news": [
+    {
+      "title": "Klijent v3",
+      "date": "07.12.2026.",
+      "tags": ["Update"],
+      "body": "Ispravljen crash, novi izgled, hrvatski jezik i brži alt-tab."
+    }
+  ]
+}
